@@ -1,14 +1,13 @@
 package com.eaglepoint.textanalyzer.service;
 
-import com.eaglepoint.textanalyzer.model.AnalysisResponse;
-import org.springframework.stereotype.Service;
-
-import java.util.Arrays;
-import java.util.Comparator;
 import java.util.List;
 import java.util.Map;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
+
+import org.springframework.stereotype.Service;
+
+import com.eaglepoint.textanalyzer.model.AnalysisResponse;
 
 @Service
 public class TextAnalysisService {

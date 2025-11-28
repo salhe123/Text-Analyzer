@@ -1,5 +1,1 @@
-com/eaglepoint/textanalyzer/model/TextRequest.class
-com/eaglepoint/textanalyzer/TextAnalyzerApplication.class
 com/eaglepoint/textanalyzer/controller/AnalysisController.class
-com/eaglepoint/textanalyzer/service/TextAnalysisService.class
-com/eaglepoint/textanalyzer/model/AnalysisResponse.class
